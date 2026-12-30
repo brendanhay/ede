@@ -1,0 +1,10 @@
+{}
+---
+{% extends "ext-base.ede" %}
+{% block title %}Handbook{% endblock %}
+{% block body %}
+  <main>
+{% block article %}
+{% endblock %}
+  </main>
+{% endblock %}
