@@ -233,7 +233,9 @@ parseWith config f name input =
     extends (_, _) (Failure err) = failure err
     extends (key, delta :| _) (Success ss) =
       f config key delta
-        >>= result failure (success . mappend ss . _tmplIncl)
+        >>= result failure (success . mappend ss . ancestors)
+
+    ancestors parent = _tmplIncl parent <> _tmplExtends parent
 
 -- | 'HashMap' resolver for @include@ expressions.
 --

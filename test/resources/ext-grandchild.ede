@@ -1,0 +1,7 @@
+{}
+---
+{% extends "ext-section.ede" %}
+{% block title %}Chapter one, {{ super }}{% endblock %}
+{% block article %}
+    <p>Three levels deep.</p>
+{% endblock %}
